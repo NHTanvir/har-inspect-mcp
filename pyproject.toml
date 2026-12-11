@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "har-inspect-mcp"
+version = "0.1.0"
+description = "HAR file MCP server: lets Claude and other AI assistants find slow, failed, large and repeated web requests from a browser recording. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "model-context-protocol", "python", "ai-agents", "claude", "claude-code", "cursor", "developer-tools", "har", "web-performance", "chrome-devtools", "network-analysis", "debugging", "http"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/har-inspect-mcp"
+
+[project.scripts]
+har-inspect-mcp = "har_inspect_mcp:main"
+
+[tool.setuptools]
+py-modules = ["har_inspect_mcp"]
